@@ -9,7 +9,7 @@ class AlunoForm(forms.ModelForm):
     class Meta:
         model = Aluno
         fields = ["nome", "turma", "nota"]
-
+        
 def index(request):
     return render(request, "index.html")
 
